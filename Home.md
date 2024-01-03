@@ -7,5 +7,5 @@ Welcome to the JLI-C wiki!
 ## Chapters
 
 ### 1. Installation and Setup
-### 2. Current Commands
+### 2. Commands & Usage
 ### 3. Improving JLI-C
